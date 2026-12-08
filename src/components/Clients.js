@@ -6,7 +6,6 @@ const clients = [
   { name: 'Google', logo: '/clients/google.png', alt: 'Google Logo' },
   { name: 'United Airlines', logo: '/clients/unitedairlines.png', alt: 'United Airlines Logo' },
   { name: 'Walmart', logo: '/clients/walmart.svg', alt: 'Walmart Logo' },
-  { name: "L'Oréal", logo: '/clients/loreal.svg', alt: "L'Oréal Logo" },
   { name: 'KPMG', logo: '/clients/kpmg.svg', alt: 'KPMG Logo' },
   { name: 'Scotiabank', logo: '/clients/scotiabank.svg', alt: 'Scotiabank Logo' },
   { name: 'BMW', logo: '/clients/bmw.svg', alt: 'BMW Logo' },
